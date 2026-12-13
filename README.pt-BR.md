@@ -15,6 +15,8 @@ Um ícone na barra do GNOME que mostra quanto você já gastou do limite do Clau
  └──────────────────────────────────────────┘
 ```
 
+![Na barra do GNOME](docs/screenshot.png)
+
 > Projeto independente da comunidade. Não é afiliado nem endossado pela Anthropic.
 
 ## Por que isso existe

@@ -15,6 +15,8 @@ A GNOME top-bar icon that shows how much of your Claude limit you have used: the
  └──────────────────────────────────────────────┘
 ```
 
+![In the GNOME top bar](docs/screenshot.png)
+
 > Independent community project. Not affiliated with or endorsed by Anthropic.
 > (The menu text in the app is in Portuguese for now.)
 

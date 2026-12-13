@@ -4,17 +4,6 @@
 
 A GNOME top-bar icon that shows how much of your Claude limit you have used: the **5-hour session** and the **week**. It updates the moment Claude Code responds, with **no polling, no token and no network**.
 
-```
-  ◔ 24% · 40%      ← ring icon + session · week
- ┌──────────────────────────────────────────────┐
- │ Session (5h): 24% — resets in 2h13 (18:30)   │
- │ Week: 40% — resets in 2d 20h (16/12 12:00)   │
- │ Updated 2 min ago                            │
- │ ──────────────────────────────────────────── │
- │ Quit                                         │
- └──────────────────────────────────────────────┘
-```
-
 ![In the GNOME top bar](docs/screenshot.png)
 
 ![Menu with the time until each reset](docs/screenshot-menu.png)

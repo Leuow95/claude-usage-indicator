@@ -4,17 +4,6 @@
 
 Um ícone na barra do GNOME que mostra quanto você já gastou do limite do Claude: a **sessão de 5 horas** e a **semana**. Atualiza na hora em que o Claude Code responde, **sem polling, sem token e sem rede**.
 
-```
-  ◔ 24% · 40%      ← ícone com anel + sessão · semana
- ┌──────────────────────────────────────────┐
- │ Sessão (5h): 24% — reseta em 2h13 (18:30) │
- │ Semana: 40% — reseta em 2d 20h (16/12 12:00) │
- │ Atualizado há 2 min                       │
- │ ───────────────────────────────────────── │
- │ Sair                                      │
- └──────────────────────────────────────────┘
-```
-
 ![Na barra do GNOME](docs/screenshot.png)
 
 ![Menu com o tempo até cada reset](docs/screenshot-menu.png)
